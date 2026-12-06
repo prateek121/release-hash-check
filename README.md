@@ -1,5 +1,23 @@
 # Release Hash Check
 
+Check a release file against a digest obtained through a trusted channel. A match exits 0.
+
+## Use in CI or automation
+
+From the repository root, run the bundled example:
+
+```sh
+python3 tool.py examples/sample.txt ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad
+```
+
+Expected result:
+
+```text
+SHA-256 verified.
+```
+
+## Usage details
+
 Verify a downloaded release against an expected SHA-256 digest before using it. The checker streams one local regular file and prints a short pass or mismatch result suitable for scripts.
 
 ## Try it
