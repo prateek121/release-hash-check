@@ -61,4 +61,6 @@ The example itself exits 0 when both results match expectations.
 
 The checker verifies the file bytes against the supplied digest. It cannot authenticate the publisher, verify a signature or evaluate software behavior.
 
+For disconnected Python deployments, [verify a wheel and its PyPI publisher offline](examples/offline-pypi.md). The example pairs a GitHub release file with its matching PyPI provenance document and checks both before installation.
+
 Requires Python 3.8+ and its standard library. Run `python3 -m unittest discover -v` for the regression suite.
